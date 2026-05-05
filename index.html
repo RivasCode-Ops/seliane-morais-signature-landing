@@ -220,6 +220,118 @@
     .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 
+    .related-strip {
+      padding-top: 14px;
+      padding-bottom: 6px;
+    }
+
+    .experience-showcase {
+      background: linear-gradient(145deg, #f8f1e9 0%, #eddccf 100%);
+      border: 1px solid rgba(133, 31, 46, 0.12);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-deep);
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 1fr 1.08fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .experience-copy h3 {
+      color: var(--wine);
+      font-size: clamp(1.9rem, 3vw, 2.8rem);
+      margin-bottom: 12px;
+      max-width: 14ch;
+    }
+
+    .experience-copy p {
+      max-width: 54ch;
+      color: #634e45;
+      margin-bottom: 10px;
+    }
+
+    .experience-copy .accent-line {
+      width: 78px;
+      height: 3px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--gold), var(--wine));
+      margin-top: 14px;
+    }
+
+    .experience-media {
+      min-height: 340px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(133, 31, 46, 0.14);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      background: #dfc3a8;
+    }
+
+    .experience-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .experience-media .fallback {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 18px;
+      color: #6f4a38;
+      font-weight: 700;
+      background: linear-gradient(145deg, #ecd9c4, #d6b08f);
+    }
+
+    .related-cards {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .related-card {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(133, 31, 46, 0.12);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-soft);
+      padding: 16px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      backdrop-filter: blur(2px);
+    }
+
+    .related-card i {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--wine);
+      background: rgba(212, 175, 55, 0.22);
+      flex-shrink: 0;
+      font-size: 0.9rem;
+    }
+
+    .related-card h4 {
+      font-size: 1.02rem;
+      color: var(--brown);
+      margin-bottom: 4px;
+      font-family: "Lato", sans-serif;
+      font-weight: 900;
+    }
+
+    .related-card p {
+      font-size: 0.9rem;
+      color: #6a544d;
+      line-height: 1.45;
+    }
+
     .card {
       background: var(--white);
       border: 1px solid rgba(133, 31, 46, 0.1);
@@ -392,6 +504,41 @@
       color: var(--wine);
     }
 
+    .location-link {
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--wine);
+      font-weight: 700;
+    }
+
+    .agency-signature {
+      margin-top: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 12px;
+      border: 1px solid rgba(133, 31, 46, 0.12);
+      background: rgba(255, 255, 255, 0.62);
+    }
+
+    .agency-signature img {
+      width: 120px;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+    }
+
+    .agency-signature span {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #7a5f54;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
     .wpp-float {
       position: fixed;
       right: 16px;
@@ -419,12 +566,14 @@
 
     @media (max-width: 980px) {
       .hero-main,
-      .about-wrap { grid-template-columns: 1fr; }
+      .about-wrap,
+      .experience-showcase { grid-template-columns: 1fr; }
       .hero-media,
-      .about-media { min-height: 280px; }
+      .about-media,
+      .experience-media { min-height: 280px; }
       .hero-benefits { grid-template-columns: 1fr 1fr; }
       .grid-4 { grid-template-columns: 1fr 1fr; }
-      .grid-3, .numbers, .final-icons { grid-template-columns: 1fr; }
+      .grid-3, .numbers, .final-icons, .related-cards { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 760px) {
@@ -490,6 +639,50 @@
     </section>
 
     <section class="section" id="beneficios">
+      <div class="container related-strip">
+        <div class="experience-showcase reveal">
+          <div class="experience-copy">
+            <span class="eyebrow">Vitrine sensorial</span>
+            <h3>Mais que atendimento. Um ritual de presença.</h3>
+            <p>
+              Cada detalhe do espaço foi pensado para acolher você com beleza, pausa e sofisticação.
+              Da curadoria de cosméticos aos momentos de café e vinho, tudo convida o corpo a relaxar
+              e a mente a desacelerar.
+            </p>
+            <div class="accent-line" aria-hidden="true"></div>
+          </div>
+
+          <div class="experience-media" role="img" aria-label="imagem grande e emocional do espaço boutique">
+            <img src="assets/sobre-espaco.png" alt="ambiente premium de estética com atmosfera acolhedora" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="fallback">imagem emocional do espaço premium</div>
+          </div>
+        </div>
+
+        <div class="related-cards reveal">
+          <article class="related-card">
+            <i class="fa-solid fa-pump-soap"></i>
+            <div>
+              <h4>Curadoria de cosméticos</h4>
+              <p>Produtos selecionados para prolongar o cuidado além da sessão.</p>
+            </div>
+          </article>
+          <article class="related-card">
+            <i class="fa-solid fa-mug-hot"></i>
+            <div>
+              <h4>Pausa com café especial</h4>
+              <p>Um gesto de acolhimento que transforma o tempo em experiência.</p>
+            </div>
+          </article>
+          <article class="related-card">
+            <i class="fa-solid fa-wine-glass"></i>
+            <div>
+              <h4>Vinhoteca exclusiva</h4>
+              <p>Rótulos escolhidos para momentos de presença, celebração e bem-estar.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
       <div class="container">
         <div class="section-head reveal">
           <h2>Benefícios que você sente na pele</h2>
@@ -623,11 +816,20 @@
       <div>
         <h4>Selaine Morais Signature</h4>
         <p>Beleza. Cor. Terapia. Você no centro de tudo.</p>
+        <p>Av. Nossa Senhora de Fátima, 859, Picos-PI</p>
+        <a class="location-link" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Nossa+Senhora+de+Fátima,+859,+Picos-PI&travelmode=driving" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          Como chegar no Google Maps/Earth
+        </a>
+        <div class="agency-signature">
+          <span>Desenvolvido por</span>
+          <img src="assets/logo-agencia.png" alt="Marca da agência de marketing digital">
+        </div>
       </div>
       <div class="social">
         <a href="https://www.instagram.com/selianedemorais" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
         <a href="https://wa.me/5589941222396" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Av.+Nossa+Senhora+de+Fátima,+859,+Picos-PI" target="_blank" rel="noopener noreferrer" aria-label="Endereço no Maps"><i class="fa-solid fa-location-dot"></i></a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Av.+Nossa+Senhora+de+Fátima,+859,+Picos-PI&travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="Traçar rota no Maps"><i class="fa-solid fa-location-dot"></i></a>
       </div>
     </div>
   </footer>
@@ -635,6 +837,14 @@
   <a class="wpp-float" href="https://wa.me/5589941222396?text=Olá%2C%20vim%20pelo%20site%20e%20quero%20minha%20avaliação" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
   </a>
+
+  <!-- Widget oficial de interpretação em Libras (VLibras) -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
 
   <script>
     (function () {
@@ -652,6 +862,10 @@
 
       document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
     })();
+  </script>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget("https://vlibras.gov.br/app");
   </script>
 </body>
 </html>
