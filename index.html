@@ -333,6 +333,34 @@
       background: linear-gradient(160deg, #f3e2cc, #d8b08f);
     }
 
+    .about-text-image {
+      border-radius: 14px;
+      overflow: hidden;
+      min-height: 320px;
+      border: 1px solid rgba(91, 31, 46, 0.12);
+      position: relative;
+      background: #ead8c2;
+    }
+
+    .about-text-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-text-image .placeholder {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 18px;
+      font-weight: 700;
+      color: #6b4a2f;
+      background: linear-gradient(160deg, #f3e2cc, #d8b08f);
+    }
+
     .about-list {
       list-style: none;
       display: grid;
@@ -622,22 +650,13 @@
       <div class="container">
         <div class="about-wrap reveal">
           <div class="about-image" role="img" aria-label="foto do espaço com iluminação quente e acolhedora">
-            <img src="assets/cafe-vinho.png" alt="foto do espaço com iluminação quente" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <img src="assets/sobre-espaco.png" alt="foto do espaço com iluminação quente" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <div class="placeholder">placeholder: foto do espaço com taça de vinho</div>
           </div>
 
-          <div>
-            <h1 style="font-size: clamp(2rem, 3.5vw, 3rem); margin-bottom: 12px;">Mais que beleza. É sobre você.</h1>
-            <p>
-              Seliane Morais Signature nasceu para oferecer uma experiência completa de beleza, core e terapia,
-              unindo técnica, sensibilidade e acolhimento verdadeiro.
-            </p>
-            <ul class="about-list">
-              <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Ambiente sofisticado e acolhedor</li>
-              <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Protocolos exclusivos e personalizados</li>
-              <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Cuidado que transforma por dentro e por fora</li>
-            </ul>
-            <a class="btn btn-outline-gold" href="https://www.instagram.com/selianedemorais" target="_blank" rel="noopener noreferrer">Conheça nossa história</a>
+          <div class="about-text-image" role="img" aria-label="arte com texto institucional da Seliane Morais Signature">
+            <img src="assets/sobre-texto.png" alt="arte institucional com frase mais que beleza é sobre você" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="placeholder">placeholder: arte institucional da seção sobre</div>
           </div>
         </div>
       </div>
