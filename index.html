@@ -3,160 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Seliane Morais Signature - Beleza, Core & Terapia com acolhimento, luxo e cuidado verdadeiro.">
+  <meta name="description" content="Selaine Morais Signature - Beleza. Cor. Terapia. Uma experiência boutique de cuidado e transformação.">
   <meta name="theme-color" content="#F6F1EB">
-  <title>Seliane Morais Signature | Landing Page</title>
+  <title>Selaine Morais Signature | Beleza. Cor. Terapia.</title>
 
-  <!-- Google Fonts obrigatórias -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Playfair+Display:wght@500;700;800&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome 6 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
   <style>
     :root {
-      --wine: #5B1F2E;
+      --wine: #851F2E;
       --gold: #D4AF37;
-      --bege: #F6F1EB;
-      --rose-bege: #EEEDDD;
-      --text-dark: #2C2C2C;
-      --text-body: #4A4A4A;
+      --beige: #F6F1EB;
+      --rose-beige: #EEDDD0;
+      --brown: #3B2B26;
       --white: #FFFFFF;
-      --ok: #61A976;
-      --line: rgba(91, 31, 46, 0.14);
-      --shadow: 0 10px 24px rgba(44, 44, 44, 0.08);
-      --radius: 16px;
-      --btn-radius: 40px;
-      --section-space: 80px;
-      --container: 1140px;
+      --text: #4B3A34;
+      --line: rgba(133, 31, 46, 0.12);
+      --shadow-soft: 0 12px 28px rgba(59, 43, 38, 0.1);
+      --shadow-deep: 0 20px 40px rgba(59, 43, 38, 0.14);
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --radius-sm: 14px;
+      --container: 1160px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html, body {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { scroll-behavior: smooth; }
 
     body {
       font-family: "Lato", sans-serif;
-      font-size: 16px;
-      color: var(--text-body);
+      background: linear-gradient(180deg, #fcf8f4 0%, var(--beige) 58%, #f8f1e9 100%);
+      color: var(--text);
       line-height: 1.65;
-      background: var(--bege);
       padding-top: 88px;
     }
 
-    h1, h2, h3, h4 {
-      font-family: "Playfair Display", serif;
+    h1, h2, h3, h4 { font-family: "Playfair Display", serif; color: var(--brown); line-height: 1.15; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .container { width: min(92%, var(--container)); margin: 0 auto; }
+    .section { padding: 84px 0; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      font-weight: 900;
       color: var(--wine);
-      line-height: 1.2;
-    }
-
-    h1 {
-      font-size: 48px;
-      font-weight: 700;
-    }
-
-    h2 {
-      font-size: 24px;
-      font-weight: 700;
-      color: var(--text-dark);
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .container {
-      width: min(92%, var(--container));
-      margin: 0 auto;
-    }
-
-    .section {
-      padding: var(--section-space) 0;
-    }
-
-    .section-head {
-      margin-bottom: 26px;
-    }
-
-    .section-head p {
-      margin-top: 8px;
-      max-width: 70ch;
-    }
-
-    .card {
-      background: var(--rose-bege);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      border: 1px solid rgba(91, 31, 46, 0.08);
+      margin-bottom: 10px;
     }
 
     .btn {
+      min-height: 52px;
+      padding: 14px 30px;
+      border-radius: 999px;
+      border: 1px solid transparent;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      min-height: 52px;
-      padding: 14px 32px;
-      border-radius: var(--btn-radius);
-      border: 1px solid transparent;
       font-weight: 900;
       letter-spacing: 0.2px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
       cursor: pointer;
     }
 
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 22px rgba(91, 31, 46, 0.16);
-    }
-
-    .btn-primary {
-      background: var(--wine);
-      color: var(--white);
-    }
-
-    .btn-primary:hover {
-      background: #6b2537;
-    }
-
-    .btn-outline-gold {
+    .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-soft); }
+    .btn-primary { background: var(--wine); color: var(--white); }
+    .btn-primary:hover { background: #952336; }
+    .btn-outline {
       background: transparent;
-      border-color: var(--gold);
       color: var(--wine);
+      border-color: rgba(133, 31, 46, 0.28);
     }
+    .btn-outline:hover { background: #fff4f6; }
+    .btn-gold { background: var(--gold); color: var(--wine); }
+    .btn-gold:hover { background: #e2bd4d; }
 
-    .btn-outline-gold:hover {
-      background: #fbf2d9;
-    }
-
-    .btn-gold {
-      background: var(--gold);
-      color: var(--wine);
-      font-weight: 900;
-    }
-
-    .btn-gold:hover {
-      background: #e5bf48;
-    }
-
-    /* Menu fixo no topo */
     .topbar {
       position: fixed;
+      inset: 0 0 auto 0;
       z-index: 1000;
-      top: 0;
-      left: 0;
-      width: 100%;
-      background: rgba(246, 241, 235, 0.96);
-      backdrop-filter: blur(6px);
+      background: rgba(246, 241, 235, 0.92);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--line);
     }
 
@@ -165,90 +98,85 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      color: var(--wine);
+      gap: 16px;
     }
 
     .brand img {
-      height: 44px;
       width: auto;
-      border-radius: 8px;
+      height: 46px;
+      border-radius: 10px;
     }
 
     .menu {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 18px;
       font-weight: 700;
-      color: var(--text-dark);
+      color: var(--brown);
     }
 
     .menu a {
+      padding: 6px 2px;
       border-bottom: 2px solid transparent;
-      padding: 4px 2px;
       transition: 0.2s ease;
     }
-
-    .menu a:hover {
-      color: var(--wine);
-      border-bottom-color: var(--gold);
-    }
+    .menu a:hover { color: var(--wine); border-bottom-color: var(--gold); }
+    .menu .btn { min-height: 42px; padding: 10px 20px; }
 
     /* HERO */
     .hero {
-      background: linear-gradient(120deg, #f9f4ef, #f4ece3);
+      padding: 30px 0 72px;
     }
 
-    .hero-grid {
+    .hero-wrap {
+      background: linear-gradient(130deg, #f9f2ea 0%, #efe1d4 100%);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(133, 31, 46, 0.12);
+      overflow: hidden;
+      box-shadow: var(--shadow-deep);
+    }
+
+    .hero-main {
+      padding: 32px;
       display: grid;
-      grid-template-columns: 1.05fr 1fr;
+      grid-template-columns: 1fr 1.04fr;
       gap: 24px;
-      align-items: center;
+      align-items: stretch;
+    }
+
+    .hero-copy h1 {
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      color: var(--wine);
+      margin-bottom: 12px;
+      max-width: 10ch;
     }
 
     .hero-subtitle {
-      font-size: 24px;
-      color: var(--text-dark);
-      margin: 12px 0 10px;
+      font-size: 1.3rem;
+      color: var(--brown);
+      margin-bottom: 8px;
       font-family: "Playfair Display", serif;
     }
 
     .hero-copy p {
-      max-width: 58ch;
-      margin-bottom: 20px;
+      max-width: 54ch;
+      margin-bottom: 18px;
+      color: #5a4640;
     }
 
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
-    .hero-image {
-      min-height: 390px;
-      border-radius: var(--radius);
+    .hero-media {
+      border-radius: var(--radius-md);
       overflow: hidden;
+      min-height: 440px;
+      border: 1px solid rgba(133, 31, 46, 0.14);
       position: relative;
-      box-shadow: var(--shadow);
-      border: 1px solid rgba(91, 31, 46, 0.12);
-      background: linear-gradient(150deg, #f5e8d7, #e9d0b2);
+      background: #dec4aa;
     }
 
-    .hero-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .hero-image .placeholder {
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-media .fallback {
       position: absolute;
       inset: 0;
       display: none;
@@ -256,20 +184,47 @@
       justify-content: center;
       text-align: center;
       padding: 20px;
-      color: #6b4a2f;
+      color: #6f4a38;
       font-weight: 700;
-      background: linear-gradient(160deg, #f4e3cf, #d9b38f);
+      background: linear-gradient(145deg, #ecd9c4, #d6b08f);
     }
 
-    /* BENEFÍCIOS E SERVIÇOS */
-    .grid-3 {
+    .hero-benefits {
+      border-top: 1px solid rgba(133, 31, 46, 0.12);
+      background: rgba(91, 31, 46, 0.96);
+      color: #f6efe9;
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      padding: 16px 18px;
     }
 
-    .benefit-card,
-    .service-card {
+    .hero-benefits .item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 0.92rem;
+    }
+
+    .hero-benefits i { color: var(--gold); margin-top: 4px; }
+    .hero-benefits b { color: #fff; font-weight: 900; }
+
+    /* BENEFICIOS + SERVICOS */
+    .section-head {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .section-head h2 { font-size: clamp(1.8rem, 3vw, 2.7rem); color: var(--wine); }
+    .section-head p { margin-top: 8px; color: #6a544d; }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+
+    .card {
+      background: var(--white);
+      border: 1px solid rgba(133, 31, 46, 0.1);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
       padding: 22px;
     }
 
@@ -280,138 +235,101 @@
       border-radius: 50%;
       display: grid;
       place-items: center;
-      font-size: 1rem;
       margin-bottom: 12px;
-      background: rgba(212, 175, 55, 0.16);
       color: var(--wine);
+      background: rgba(212, 175, 55, 0.18);
+      font-size: 0.98rem;
     }
 
     .benefit-card h3,
-    .service-card h3 {
-      font-size: 1.3rem;
-      margin-bottom: 8px;
-    }
+    .service-card h3 { color: var(--brown); font-size: 1.25rem; margin-bottom: 8px; }
 
-    /* SOBRE O ESPAÇO */
+    /* SOBRE */
     .about-wrap {
+      background: linear-gradient(140deg, #f9f2ea 0%, var(--rose-beige) 100%);
+      border: 1px solid rgba(133, 31, 46, 0.12);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-deep);
+      padding: 24px;
       display: grid;
-      grid-template-columns: 1fr 1.05fr;
-      gap: 20px;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 22px;
       align-items: stretch;
-      background: linear-gradient(145deg, #f8f0e6, #efe0d0);
-      border: 1px solid rgba(91, 31, 46, 0.12);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
+    }
+
+    .about-media {
+      min-height: 440px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(133, 31, 46, 0.14);
+      position: relative;
+      background: #dfc3a8;
+    }
+    .about-media img { width: 100%; height: 100%; object-fit: cover; }
+    .about-media .fallback {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
       padding: 20px;
-    }
-
-    .about-image {
-      border-radius: 14px;
-      overflow: hidden;
-      min-height: 320px;
-      border: 1px solid rgba(91, 31, 46, 0.12);
-      position: relative;
-      background: #ddc2a2;
-    }
-
-    .about-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .about-image .placeholder {
-      position: absolute;
-      inset: 0;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 18px;
+      color: #6f4a38;
       font-weight: 700;
-      color: #6b4a2f;
-      background: linear-gradient(160deg, #f3e2cc, #d8b08f);
+      background: linear-gradient(145deg, #ecd9c4, #d6b08f);
     }
 
-    .about-text-image {
-      border-radius: 14px;
-      overflow: hidden;
-      min-height: 320px;
-      border: 1px solid rgba(91, 31, 46, 0.12);
-      position: relative;
-      background: #ead8c2;
-    }
-
-    .about-text-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .about-text-image .placeholder {
-      position: absolute;
-      inset: 0;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 18px;
-      font-weight: 700;
-      color: #6b4a2f;
-      background: linear-gradient(160deg, #f3e2cc, #d8b08f);
-    }
-
-    .about-list {
-      list-style: none;
-      display: grid;
-      gap: 8px;
-      margin: 14px 0 18px;
-    }
-
-    .about-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-
-    .about-list i {
-      margin-top: 4px;
+    .about-content h2 {
+      font-size: clamp(2rem, 3.8vw, 3.2rem);
       color: var(--wine);
+      margin-bottom: 12px;
+      max-width: 12ch;
+    }
+    .about-content p { margin-bottom: 14px; max-width: 52ch; }
+    .about-list { list-style: none; display: grid; gap: 8px; margin-bottom: 18px; }
+    .about-list li { display: flex; gap: 8px; align-items: flex-start; }
+    .about-list i { color: var(--wine); margin-top: 4px; }
+
+    /* PROVA SOCIAL E NUMEROS */
+    .quote-card {
+      background: var(--white);
+      border: 1px solid rgba(133, 31, 46, 0.1);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
+      padding: 26px;
+      text-align: center;
     }
 
-    /* PROVA SOCIAL */
-    .social-wrap {
-      display: grid;
-      gap: 14px;
+    .quote-card p {
+      font-size: clamp(1.15rem, 2vw, 1.55rem);
+      color: var(--brown);
+      margin-bottom: 8px;
+      font-family: "Playfair Display", serif;
     }
 
-    .quote-box {
-      padding: 20px;
-    }
-
-    .stars {
-      color: var(--gold);
-      font-size: 1.05rem;
-      letter-spacing: 1px;
-      margin-top: 10px;
-    }
+    .quote-card span { color: #7b6258; font-weight: 700; }
 
     .numbers {
+      margin-top: 16px;
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
     }
 
-    .number-card {
-      padding: 16px;
+    .num-card {
+      background: var(--white);
+      border: 1px solid rgba(133, 31, 46, 0.1);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
+      padding: 18px;
       text-align: center;
     }
 
-    .number-card strong {
+    .num-card strong {
       display: block;
       color: var(--wine);
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
       font-family: "Playfair Display", serif;
-      font-size: 2rem;
       line-height: 1;
       margin-bottom: 8px;
     }
@@ -419,329 +337,307 @@
     /* CTA FINAL */
     .cta-final {
       background: var(--wine);
+      border-radius: var(--radius-lg);
       color: var(--white);
-    }
-
-    .cta-final h2,
-    .cta-final p {
-      color: var(--white);
-    }
-
-    .cta-inner {
+      padding: 34px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 14px;
+      gap: 16px;
       flex-wrap: wrap;
+      box-shadow: var(--shadow-deep);
     }
+    .cta-final h2 { color: var(--white); font-size: clamp(1.8rem, 3.4vw, 2.8rem); }
+    .cta-final p { color: #f8e8ea; }
 
-    /* RODAPÉ */
-    footer {
-      background: #efe7dc;
-      border-top: 1px solid var(--line);
-      padding: 34px 0 90px;
-    }
-
-    .footer-grid {
+    .final-icons {
+      margin-top: 14px;
       display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .final-icons .item {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      color: #f9eaec;
+      font-size: 0.93rem;
+      display: flex;
       gap: 8px;
-      color: var(--text-dark);
     }
+    .final-icons i { color: var(--gold); margin-top: 3px; }
 
-    .open {
-      color: var(--ok);
-      font-weight: 800;
+    /* RODAPE */
+    footer {
+      margin-top: 70px;
+      background: #f2e7dc;
+      border-top: 1px solid var(--line);
+      padding: 34px 0 94px;
     }
-
-    .footer-links {
-      margin-top: 8px;
+    .foot {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
-      font-weight: 700;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: center;
+    }
+    .foot h4 { color: var(--wine); font-size: 1.35rem; }
+    .foot p { color: #6b544b; }
+    .foot .social {
+      display: flex;
+      gap: 12px;
+      font-size: 1.08rem;
       color: var(--wine);
     }
 
-    /* WhatsApp fixo */
     .wpp-float {
       position: fixed;
-      z-index: 1200;
       right: 16px;
       bottom: 16px;
       width: 58px;
       height: 58px;
       border-radius: 50%;
-      display: grid;
-      place-items: center;
       background: #25D366;
       color: #fff;
+      display: grid;
+      place-items: center;
       font-size: 1.5rem;
       box-shadow: 0 12px 24px rgba(37, 211, 102, 0.35);
+      z-index: 1200;
       transition: transform 0.2s ease;
     }
+    .wpp-float:hover { transform: translateY(-2px) scale(1.02); }
 
-    .wpp-float:hover {
-      transform: translateY(-2px) scale(1.02);
-    }
-
-    /* Fade-in ao scroll */
     .reveal {
       opacity: 0;
       transform: translateY(16px);
       transition: opacity 0.65s ease, transform 0.65s ease;
     }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
+    @media (max-width: 980px) {
+      .hero-main,
+      .about-wrap { grid-template-columns: 1fr; }
+      .hero-media,
+      .about-media { min-height: 280px; }
+      .hero-benefits { grid-template-columns: 1fr 1fr; }
+      .grid-4 { grid-template-columns: 1fr 1fr; }
+      .grid-3, .numbers, .final-icons { grid-template-columns: 1fr; }
     }
 
-    @media (max-width: 920px) {
-      h1 {
-        font-size: 38px;
-      }
-
-      .hero-grid,
-      .about-wrap {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-image,
-      .about-image {
-        min-height: 250px;
-      }
-
-      .grid-3,
-      .numbers {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 700px) {
-      :root {
-        --section-space: 48px;
-      }
-
-      body {
-        padding-top: 82px;
-      }
-
-      h1 {
-        font-size: 32px;
-      }
-
-      h2 {
-        font-size: 20px;
-      }
-
-      .hero-subtitle {
-        font-size: 20px;
-      }
-
-      .topbar-inner {
-        min-height: 82px;
-      }
-
-      .menu {
-        gap: 12px;
-        font-size: 0.95rem;
-      }
-
-      .btn {
-        width: 100%;
-      }
+    @media (max-width: 760px) {
+      body { padding-top: 82px; }
+      .section { padding: 56px 0; }
+      .topbar-inner { min-height: 82px; }
+      .menu { gap: 10px; font-size: 0.92rem; flex-wrap: wrap; justify-content: flex-end; }
+      .menu .btn { display: none; }
+      .hero-main { padding: 20px; }
+      .cta-final { padding: 24px; }
+      .btn { width: 100%; }
+      .foot { flex-direction: column; align-items: flex-start; }
     }
   </style>
 </head>
 <body>
-  <!-- MENU FIXO -->
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="#inicio" aria-label="Seliane Morais Signature">
-        <img src="assets/logo-seliane.png" alt="Logo Seliane Morais Signature">
+      <a class="brand" href="#inicio" aria-label="Selaine Morais Signature">
+        <img src="assets/logo-seliane.png" alt="Logo Selaine Morais Signature">
       </a>
+
       <nav class="menu" aria-label="Principal">
         <a href="#inicio">Início</a>
         <a href="#beneficios">Benefícios</a>
         <a href="#servicos">Serviços</a>
         <a href="#contato">Contato</a>
+        <a class="btn btn-primary" href="https://wa.me/5589941222396?text=Olá%2C%20vim%20pelo%20site%20e%20quero%20minha%20avaliação" target="_blank" rel="noopener noreferrer">Agendar Avaliação</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- SEÇÃO 1: HERO -->
-    <section class="section hero" id="inicio">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <h1>Mais que beleza. É sobre você.</h1>
-          <p class="hero-subtitle">Seliane Morais Signature - Beleza, Core &amp; Terapia</p>
-          <p>
-            Transformação capilar, fortalecimento do core e terapia sensorial.
-            Ambiente com café especial e taça de vinho.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="https://wa.me/5589941222396?text=Olá%2C%20vim%20pelo%20site%20e%20quero%20minha%20avaliação" target="_blank" rel="noopener noreferrer">AGENDAR MINHA AVALIAÇÃO</a>
-            <a class="btn btn-outline-gold" href="#sobre">CONHECER HISTÓRIA</a>
-          </div>
-        </div>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-wrap reveal">
+          <div class="hero-main">
+            <div class="hero-copy">
+              <span class="eyebrow">Luxo tranquilo</span>
+              <h1>Beleza, Core &amp; Terapia</h1>
+              <p class="hero-subtitle">A transformação que você sempre quis — por dentro e por fora.</p>
+              <p>Um espaço exclusivo para você se sentir cuidada, renovada e em equilíbrio com o que realmente importa.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="https://wa.me/5589941222396?text=Olá%2C%20vim%20pelo%20site%20e%20quero%20minha%20avaliação" target="_blank" rel="noopener noreferrer">Quero meu momento</a>
+                <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+              </div>
+            </div>
 
-        <div class="hero-image reveal" role="img" aria-label="foto do espaço com taça de vinho">
-          <img src="assets/cafe-vinho.png" alt="foto do espaço com taça de vinho e xícara de café" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <div class="placeholder">placeholder: foto do espaço com taça de vinho</div>
+            <div class="hero-media" role="img" aria-label="imagem de ambiente premium com cadeira, vinho e café">
+              <img src="assets/cafe-vinho.png" alt="ambiente premium com cadeira, vinho e café" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="fallback">imagem com atmosfera acolhedora, premium e sensorial</div>
+            </div>
+          </div>
+
+          <div class="hero-benefits">
+            <div class="item"><i class="fa-regular fa-circle-check"></i><div><b>Atendimento exclusivo</b> — Você no centro de tudo</div></div>
+            <div class="item"><i class="fa-regular fa-circle-check"></i><div><b>Experiência sensorial</b> — Ambiente que acolhe</div></div>
+            <div class="item"><i class="fa-regular fa-circle-check"></i><div><b>Resultados reais</b> — Beleza com propósito</div></div>
+            <div class="item"><i class="fa-regular fa-circle-check"></i><div><b>Cuidado integral</b> — Corpo, mente e autoestima</div></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SEÇÃO 2: BENEFÍCIOS -->
     <section class="section" id="beneficios">
       <div class="container">
         <div class="section-head reveal">
-          <h2>Benefícios pensados para você</h2>
+          <h2>Benefícios que você sente na pele</h2>
+          <p>Cada detalhe foi pensado para gerar transformação com acolhimento, sofisticação e segurança.</p>
         </div>
-        <div class="grid-3">
+        <div class="grid-4">
           <article class="card benefit-card reveal">
-            <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
-            <h3>Ambiente Sofisticado</h3>
-            <p>Espaço preparado para seu bem-estar com café e vinho.</p>
+            <i class="fa-regular fa-heart"></i>
+            <h3>Confiança renovada</h3>
+            <p>Você se reconecta com sua autoestima e com a sua melhor versão.</p>
           </article>
           <article class="card benefit-card reveal">
-            <i class="fa-solid fa-gem" aria-hidden="true"></i>
-            <h3>Protocolos Exclusivos</h3>
-            <p>Procedimentos personalizados para sua necessidade.</p>
+            <i class="fa-solid fa-spa"></i>
+            <h3>Bem-estar real</h3>
+            <p>Atmosfera de cuidado para desacelerar e viver seu momento com presença.</p>
           </article>
           <article class="card benefit-card reveal">
-            <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
-            <h3>Cuidado que Transforma</h3>
-            <p>Atendimento humanizado que cuida de corpo e mente.</p>
+            <i class="fa-solid fa-award"></i>
+            <h3>Excelência técnica</h3>
+            <p>Protocolos autorais e execução precisa para resultados consistentes.</p>
+          </article>
+          <article class="card benefit-card reveal">
+            <i class="fa-solid fa-shield-heart"></i>
+            <h3>Segurança e confiança</h3>
+            <p>Atendimento profissional, humano e focado no seu conforto do início ao fim.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SEÇÃO 3: SERVIÇOS -->
     <section class="section" id="servicos">
       <div class="container">
         <div class="section-head reveal">
-          <h2>Serviços com foco em transformação</h2>
+          <h2>Serviços exclusivos</h2>
+          <p>Protocolos personalizados para revelar sua melhor versão.</p>
         </div>
-        <div class="grid-3">
+        <div class="grid-4">
           <article class="card service-card reveal">
-            <i class="fa-solid fa-scissors" aria-hidden="true"></i>
-            <h3>Beleza</h3>
-            <p>Transformação capilar e estética que realça sua autoestima.</p>
+            <i class="fa-solid fa-scissors"></i>
+            <h3>Transformação Capilar</h3>
+            <p>Técnicas avançadas para realçar sua beleza com saúde e brilho.</p>
           </article>
           <article class="card service-card reveal">
-            <i class="fa-solid fa-person-walking" aria-hidden="true"></i>
-            <h3>Core</h3>
-            <p>Fortalecimento do centro do corpo, equilíbrio e postura.</p>
+            <i class="fa-solid fa-person-walking"></i>
+            <h3>Fortalecimento do Core</h3>
+            <p>Métodos que fortalecem sua base, postura e confiança.</p>
           </article>
           <article class="card service-card reveal">
-            <i class="fa-solid fa-heart-circle-plus" aria-hidden="true"></i>
-            <h3>Terapia</h3>
-            <p>Acolhimento e bem-estar emocional integrado.</p>
+            <i class="fa-solid fa-hand-holding-heart"></i>
+            <h3>Terapias Integrativas</h3>
+            <p>Equilíbrio físico, mental e emocional para sua melhor versão.</p>
+          </article>
+          <article class="card service-card reveal">
+            <i class="fa-solid fa-mug-hot"></i>
+            <h3>Rituais de Bem-Estar</h3>
+            <p>Momentos de pausa e cuidado criados para você.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SEÇÃO 4: SOBRE O ESPAÇO -->
     <section class="section" id="sobre">
       <div class="container">
         <div class="about-wrap reveal">
-          <div class="about-image" role="img" aria-label="foto do espaço com iluminação quente e acolhedora">
-            <img src="assets/sobre-espaco.png" alt="foto do espaço com iluminação quente" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="placeholder">placeholder: foto do espaço com taça de vinho</div>
+          <div class="about-content">
+            <span class="eyebrow">Sobre o espaço</span>
+            <h2>Mais que beleza. É sobre você.</h2>
+            <p>Selaine Morais Signature nasceu para oferecer uma experiência completa de beleza, cor e terapia, unindo técnica, sensibilidade e acolhimento verdadeiro.</p>
+            <ul class="about-list">
+              <li><i class="fa-solid fa-check-circle"></i> Ambiente sofisticado e acolhedor</li>
+              <li><i class="fa-solid fa-check-circle"></i> Protocolos exclusivos e personalizados</li>
+              <li><i class="fa-solid fa-check-circle"></i> Cuidado que transforma por dentro e por fora</li>
+            </ul>
+            <a class="btn btn-outline" href="https://www.instagram.com/selianedemorais" target="_blank" rel="noopener noreferrer">Conheça nossa história</a>
           </div>
 
-          <div class="about-text-image" role="img" aria-label="arte com texto institucional da Seliane Morais Signature">
-            <img src="assets/sobre-texto.png" alt="arte institucional com frase mais que beleza é sobre você" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="placeholder">placeholder: arte institucional da seção sobre</div>
+          <div class="about-media" role="img" aria-label="imagem do ambiente da clínica com atmosfera luxuosa">
+            <img src="assets/sobre-espaco.png" alt="ambiente da Selaine Morais Signature" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="fallback">imagem do ambiente boutique da Selaine Morais Signature</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SEÇÃO 5: PROVA SOCIAL + NÚMEROS -->
     <section class="section">
-      <div class="container social-wrap">
-        <article class="card quote-box reveal">
-          <p><strong>"Foi mais que um atendimento, foi um reencontro comigo mesma."</strong> - Cliente Seliane Morais Signature</p>
-          <div class="stars">★★★★★</div>
+      <div class="container">
+        <article class="quote-card reveal">
+          <p>“Foi mais que um atendimento, foi um reencontro comigo mesma.”</p>
+          <span>Cliente Selaine Morais Signature</span>
         </article>
 
         <div class="numbers">
-          <article class="card number-card reveal">
-            <strong>127+</strong>
+          <article class="num-card reveal">
+            <strong>127k+</strong>
             <p>Clientes transformadas</p>
           </article>
-          <article class="card number-card reveal">
+          <article class="num-card reveal">
             <strong>174+</strong>
             <p>Procedimentos realizados</p>
           </article>
-          <article class="card number-card reveal">
-            <strong>5 anos</strong>
-            <p>De experiência e cuidado</p>
+          <article class="num-card reveal">
+            <strong>5 dias</strong>
+            <p>Para sua melhor versão</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SEÇÃO 6: CTA FINAL -->
-    <section class="section cta-final">
-      <div class="container cta-inner reveal">
-        <div>
-          <h2>Pronta para viver sua transformação?</h2>
-          <p>Agende sua avaliação e descubra o protocolo ideal para você.</p>
+    <section class="section">
+      <div class="container">
+        <div class="cta-final reveal">
+          <div>
+            <h2>Pronta para viver sua transformação?</h2>
+            <p>Agende sua avaliação e descubra o protocolo ideal para você.</p>
+          </div>
+          <a class="btn btn-gold" href="https://wa.me/5589941222396?text=Olá%2C%20vim%20pelo%20site%20e%20quero%20minha%20avaliação" target="_blank" rel="noopener noreferrer">Agendar Avaliação</a>
+
+          <div class="final-icons">
+            <div class="item"><i class="fa-regular fa-heart"></i> Ambiente acolhedor — cada detalhe pensado para você</div>
+            <div class="item"><i class="fa-regular fa-clock"></i> Atendimento sem pressa — só para você</div>
+            <div class="item"><i class="fa-solid fa-gem"></i> Protocolos exclusivos — resultados reais e duradouros</div>
+            <div class="item"><i class="fa-solid fa-shield-heart"></i> Segurança e profissionalismo — você em boas mãos</div>
+          </div>
         </div>
-        <a class="btn btn-gold" href="https://wa.me/5589941222396?text=Olá%2C%20vim%20pelo%20site%20e%20quero%20minha%20avaliação" target="_blank" rel="noopener noreferrer">AGENDAR AGORA</a>
       </div>
     </section>
   </main>
 
-  <!-- SEÇÃO 7: RODAPÉ -->
   <footer id="contato">
-    <div class="container footer-grid reveal">
-      <p><strong>Seliane Morais Signature</strong></p>
-      <p><strong>Instagram:</strong> <a href="https://www.instagram.com/selianedemorais" target="_blank" rel="noopener noreferrer">@selianedemorais</a></p>
-      <p><strong>WhatsApp:</strong> <a href="https://wa.me/5589941222396" target="_blank" rel="noopener noreferrer">89 94122-2396</a></p>
-      <p><strong>Endereço:</strong> <a href="https://www.google.com/maps/search/?api=1&query=Av.+Nossa+Senhora+de+Fátima,+859,+Picos-PI" target="_blank" rel="noopener noreferrer">Av. Nossa Senhora de Fátima, 859, Picos-PI (Abrir no Maps)</a></p>
-      <p><strong>Horário:</strong> Segunda a Sábado, 08h - 18h | <span class="open" id="openLabel">Aberta agora</span></p>
-      <nav class="footer-links" aria-label="Rodapé">
-        <a href="#inicio">Início</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#contato">Contato</a>
-      </nav>
+    <div class="container foot reveal">
+      <div>
+        <h4>Selaine Morais Signature</h4>
+        <p>Beleza. Cor. Terapia. Você no centro de tudo.</p>
+      </div>
+      <div class="social">
+        <a href="https://www.instagram.com/selianedemorais" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/5589941222396" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Av.+Nossa+Senhora+de+Fátima,+859,+Picos-PI" target="_blank" rel="noopener noreferrer" aria-label="Endereço no Maps"><i class="fa-solid fa-location-dot"></i></a>
+      </div>
     </div>
   </footer>
 
-  <!-- WhatsApp flutuante -->
-  <a
-    class="wpp-float"
-    href="https://wa.me/5589941222396?text=Olá%2C%20vim%20pelo%20site%20e%20quero%20minha%20avaliação"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Falar no WhatsApp"
-    title="Fale no WhatsApp"
-  >
-    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  <a class="wpp-float" href="https://wa.me/5589941222396?text=Olá%2C%20vim%20pelo%20site%20e%20quero%20minha%20avaliação" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
   </a>
 
   <script>
     (function () {
-      // Atualiza status de aberto/fechado
-      const now = new Date();
-      const day = now.getDay();
-      const hour = now.getHours();
-      const isOpen = day >= 1 && day <= 6 && hour >= 8 && hour < 18;
-      const openLabel = document.getElementById("openLabel");
-      if (openLabel) {
-        openLabel.textContent = isOpen ? "Aberta agora" : "Fechada agora";
-        openLabel.style.color = isOpen ? "#61A976" : "#b36c5b";
-      }
-
-      // Fade-in ao scroll
-      const revealElements = document.querySelectorAll(".reveal");
       const observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
@@ -753,7 +649,8 @@
         },
         { threshold: 0.15 }
       );
-      revealElements.forEach((el) => observer.observe(el));
+
+      document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
     })();
   </script>
 </body>
